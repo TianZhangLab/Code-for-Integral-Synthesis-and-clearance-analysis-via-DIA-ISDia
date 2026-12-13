@@ -58,4 +58,7 @@ This file is the original input datasets for generating Figures 2.
 
   * `complex_results_Fig6.xlsx`
   * `ori_etal_protein_complexes.xlsx`
+    
+Software requirements
 
+The R scripts were run using R version 4.4.1. Required R packages and their versions are listed in R_package_versions.csv. Recorded R session information is provided in All_sessionInfo.txt.
