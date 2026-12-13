@@ -1,0 +1,1408 @@
+================================================================================
+Source: ./Figure S10 outputs/Figure S10 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S11 outputs/Figure S11 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S12 outputs/Figure S12 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S13 outputs/Figure S13 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S14 outputs/Figure S14 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] ggh4x_0.3.1           
+ [2] readr_2.1.5           
+ [3] cowplot_1.2.0         
+ [4] openxlsx_4.2.8.1      
+ [5] rlang_1.2.0           
+ [6] pheatmap_1.0.13       
+ [7] ggrepel_0.9.5         
+ [8] org.Hs.eg.db_3.20.0   
+ [9] AnnotationDbi_1.68.0  
+[10] IRanges_2.40.1        
+[11] S4Vectors_0.44.0      
+[12] Biobase_2.66.0        
+[13] BiocGenerics_0.52.0   
+[14] clusterProfiler_4.14.4
+[15] readxl_1.4.3          
+[16] purrr_1.0.2           
+[17] tibble_3.2.1          
+[18] patchwork_1.3.2       
+[19] scales_1.4.0          
+[20] colorspace_2.1-0      
+[21] ggplot2_4.0.2         
+[22] stringr_1.5.1         
+[23] tidyr_1.3.1           
+[24] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S5 outputs/Figure S5 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] fs_1.6.5               
+[69] fastmatch_1.1-6        
+[70] ape_5.8-1              
+[71] nlme_3.1-164           
+[72] GenomeInfoDbData_1.2.13
+[73] cli_3.6.2              
+[74] rappdirs_0.3.4         
+[75] textshaping_1.0.0      
+[76] gtable_0.3.6           
+[77] R.methodsS3_1.8.2      
+[78] yulab.utils_0.2.4      
+[79] digest_0.6.37          
+[80] ggplotify_0.1.3        
+[81] farver_2.1.2           
+[82] memoise_2.0.1          
+[83] R.oo_1.27.1            
+[84] lifecycle_1.0.5        
+[85] httr_1.4.8             
+[86] GO.db_3.20.0           
+[87] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S6 outputs/Figure S6 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] fs_1.6.5               
+[69] fastmatch_1.1-6        
+[70] ape_5.8-1              
+[71] nlme_3.1-164           
+[72] GenomeInfoDbData_1.2.13
+[73] cli_3.6.2              
+[74] rappdirs_0.3.4         
+[75] textshaping_1.0.0      
+[76] gtable_0.3.6           
+[77] R.methodsS3_1.8.2      
+[78] yulab.utils_0.2.4      
+[79] digest_0.6.37          
+[80] ggplotify_0.1.3        
+[81] farver_2.1.2           
+[82] memoise_2.0.1          
+[83] R.oo_1.27.1            
+[84] lifecycle_1.0.5        
+[85] httr_1.4.8             
+[86] GO.db_3.20.0           
+[87] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S7 outputs/Figure S7 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] fs_1.6.5               
+[69] fastmatch_1.1-6        
+[70] ape_5.8-1              
+[71] nlme_3.1-164           
+[72] GenomeInfoDbData_1.2.13
+[73] cli_3.6.2              
+[74] rappdirs_0.3.4         
+[75] textshaping_1.0.0      
+[76] gtable_0.3.6           
+[77] R.methodsS3_1.8.2      
+[78] yulab.utils_0.2.4      
+[79] digest_0.6.37          
+[80] ggplotify_0.1.3        
+[81] farver_2.1.2           
+[82] memoise_2.0.1          
+[83] R.oo_1.27.1            
+[84] lifecycle_1.0.5        
+[85] httr_1.4.8             
+[86] GO.db_3.20.0           
+[87] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S8 outputs/Figure S8 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
+================================================================================
+Source: ./Figure S9 outputs/Figure S9 sessionInfo.txt
+================================================================================
+R version 4.4.1 (2024-06-14 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats4    grid      stats     graphics 
+[5] grDevices utils     datasets  methods  
+[9] base     
+
+other attached packages:
+ [1] readr_2.1.5           
+ [2] cowplot_1.2.0         
+ [3] openxlsx_4.2.8.1      
+ [4] rlang_1.2.0           
+ [5] pheatmap_1.0.13       
+ [6] ggrepel_0.9.5         
+ [7] org.Hs.eg.db_3.20.0   
+ [8] AnnotationDbi_1.68.0  
+ [9] IRanges_2.40.1        
+[10] S4Vectors_0.44.0      
+[11] Biobase_2.66.0        
+[12] BiocGenerics_0.52.0   
+[13] clusterProfiler_4.14.4
+[14] readxl_1.4.3          
+[15] purrr_1.0.2           
+[16] tibble_3.2.1          
+[17] patchwork_1.3.2       
+[18] scales_1.4.0          
+[19] colorspace_2.1-0      
+[20] ggplot2_4.0.2         
+[21] stringr_1.5.1         
+[22] tidyr_1.3.1           
+[23] dplyr_1.1.4           
+
+loaded via a namespace (and not attached):
+ [1] DBI_1.3.0              
+ [2] gson_0.1.0             
+ [3] magrittr_2.0.3         
+ [4] DOSE_4.0.1             
+ [5] otel_0.2.0             
+ [6] compiler_4.4.1         
+ [7] RSQLite_2.3.9          
+ [8] mgcv_1.9-4             
+ [9] systemfonts_1.3.2      
+[10] png_0.1-8              
+[11] vctrs_0.7.3            
+[12] reshape2_1.4.4         
+[13] pkgconfig_2.0.3        
+[14] crayon_1.5.3           
+[15] fastmap_1.2.0          
+[16] XVector_0.46.0         
+[17] labeling_0.4.3         
+[18] utf8_1.2.4             
+[19] tzdb_0.4.0             
+[20] enrichplot_1.26.6      
+[21] UCSC.utils_1.2.0       
+[22] ragg_1.4.0             
+[23] bit_4.5.0.1            
+[24] zlibbioc_1.52.0        
+[25] cachem_1.1.0           
+[26] aplot_0.2.9            
+[27] GenomeInfoDb_1.42.3    
+[28] jsonlite_2.0.0         
+[29] blob_1.3.0             
+[30] BiocParallel_1.40.0    
+[31] parallel_4.4.1         
+[32] R6_2.6.1               
+[33] stringi_1.8.4          
+[34] RColorBrewer_1.1-3     
+[35] cellranger_1.1.0       
+[36] GOSemSim_2.32.0        
+[37] Rcpp_1.1.1             
+[38] ggtangle_0.1.2         
+[39] R.utils_2.13.0         
+[40] Matrix_1.7-0           
+[41] splines_4.4.1          
+[42] igraph_2.1.4           
+[43] tidyselect_1.2.1       
+[44] qvalue_2.38.0          
+[45] rstudioapi_0.18.0      
+[46] codetools_0.2-20       
+[47] lattice_0.22-6         
+[48] plyr_1.8.9             
+[49] treeio_1.30.0          
+[50] withr_3.0.2            
+[51] KEGGREST_1.46.0        
+[52] S7_0.2.1               
+[53] gridGraphics_0.5-1     
+[54] zip_2.3.3              
+[55] Biostrings_2.74.1      
+[56] pillar_1.11.1          
+[57] ggtree_3.14.0          
+[58] ggfun_0.2.0            
+[59] generics_0.1.4         
+[60] vroom_1.6.5            
+[61] hms_1.1.4              
+[62] tidytree_0.4.7         
+[63] glue_1.7.0             
+[64] lazyeval_0.2.2         
+[65] tools_4.4.1            
+[66] data.table_1.16.4      
+[67] fgsea_1.32.2           
+[68] babelgene_22.9         
+[69] fs_1.6.5               
+[70] fastmatch_1.1-6        
+[71] ape_5.8-1              
+[72] nlme_3.1-164           
+[73] GenomeInfoDbData_1.2.13
+[74] cli_3.6.2              
+[75] rappdirs_0.3.4         
+[76] textshaping_1.0.0      
+[77] gtable_0.3.6           
+[78] R.methodsS3_1.8.2      
+[79] yulab.utils_0.2.4      
+[80] digest_0.6.37          
+[81] ggplotify_0.1.3        
+[82] farver_2.1.2           
+[83] memoise_2.0.1          
+[84] R.oo_1.27.1            
+[85] lifecycle_1.0.5        
+[86] httr_1.4.8             
+[87] GO.db_3.20.0           
+[88] bit64_4.6.0-1          
+
+
