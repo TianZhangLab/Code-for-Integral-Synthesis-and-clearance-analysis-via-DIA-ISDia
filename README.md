@@ -10,7 +10,7 @@ This repository contains the input data used to generate Figures 1–6. Each fig
 ### Figures 1 
 
 * **Scripts**:
-  `0330_Figure1.R`
+  `Figure_1_1214.R`
 * **Input files**:
 
   * `20251207_134746_V196_DIA_all_ratios_Report 1.tsv`
@@ -19,7 +19,7 @@ This file is the original input datasets for generating Figures 1.
 ### Figures 2 
 
 * **Scripts**:
-  `0330_Figure2.R`
+  `Figure_2_1214.R`
 * **Input files**:
   * `20250204_132507_A012_SILAC_ALL2_Report with gene.tsv`
 This file is the original input datasets for generating Figures 2.
@@ -41,10 +41,10 @@ This file is the original input datasets for generating Figures 2.
 
 * **Scripts**:
 
-  * `0330_Figure3.R`
-  * `0814_Figure4.R`
-  * `0330_Figure5.R`
-  * `Figure6.R`
+  * `Figure_3_1214.R`
+  * `Figure_4_1214.R`
+  * `Figure_5_1214.R`
+  * `Figure_6_1214.R`
 
 ---
 
